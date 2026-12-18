@@ -1,5 +1,12 @@
 [
   {
+    "ticker": "2802",
+    "fund": "CSOP HSCEI Covered Call Active ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
     "ticker": "2822",
     "fund": "CSOP FTSE China A50 ETF",
     "synthetic": false,
@@ -7,92 +14,8 @@
     "active": true
   },
   {
-    "ticker": "3199",
-    "fund": "ICBC CSOP FTSE Chinese Government and Policy Bank Bond Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3122",
-    "fund": "CSOP RMB Money Market ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3147",
-    "fund": "CSOP SZSE ChiNext ETF",
-    "synthetic": true,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3167",
-    "fund": "ICBC CSOP S&P New China Sectors ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3053",
-    "fund": "CSOP Hong Kong Dollar Money Market ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3096",
-    "fund": "CSOP US Dollar Money Market ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3005",
-    "fund": "CSOP CSI 500 ETF",
-    "synthetic": true,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3033",
-    "fund": "CSOP Hang Seng TECH Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3193",
-    "fund": "CSOP Yinhua CSI 5G Communications Theme ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3109",
-    "fund": "CSOP STAR 50 Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3037",
-    "fund": "CSOP Hang Seng Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3174",
-    "fund": "CSOP Hang Seng Biotech ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3134",
-    "fund": "CSOP Huatai-PB CSI Photovoltaic Industry ETF",
+    "ticker": "2830",
+    "fund": "CSOP Saudi Arabia ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -105,6 +28,34 @@
     "active": true
   },
   {
+    "ticker": "3004",
+    "fund": "CSOP FTSE Vietnam 30 ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3005",
+    "fund": "CSOP CSI 500 ETF",
+    "synthetic": true,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3030",
+    "fund": "CSOP Gold ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3033",
+    "fund": "CSOP Hang Seng TECH Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
     "ticker": "3034",
     "fund": "CSOP NASDAQ 100 ETF",
     "synthetic": false,
@@ -112,8 +63,15 @@
     "active": true
   },
   {
-    "ticker": "3004",
-    "fund": "CSOP FTSE Vietnam 30 ETF",
+    "ticker": "3037",
+    "fund": "CSOP Hang Seng Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3053",
+    "fund": "CSOP Hong Kong Dollar Money Market ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -133,29 +91,36 @@
     "active": true
   },
   {
-    "ticker": "2830",
-    "fund": "CSOP Saudi Arabia ETF",
+    "ticker": "3096",
+    "fund": "CSOP US Dollar Money Market ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
   },
   {
-    "ticker": "3433",
-    "fund": "CSOP FTSE US Treasury 20+ Years Index ETF",
+    "ticker": "3101",
+    "fund": "CSOP Huatai-PB CSI A500 ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
   },
   {
-    "ticker": "3153",
-    "fund": "CSOP Nikkei 225 Index ETF",
+    "ticker": "3109",
+    "fund": "CSOP STAR 50 Index ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
   },
   {
-    "ticker": "3432",
-    "fund": "CSOP MSCI HK China Connect Select ETF",
+    "ticker": "3121",
+    "fund": "CSOP KOSPI 200 ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3122",
+    "fund": "CSOP RMB Money Market ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -168,8 +133,78 @@
     "active": true
   },
   {
-    "ticker": "3454",
-    "fund": "CSOP MAG Seven ETF",
+    "ticker": "3134",
+    "fund": "CSOP Huatai-PB CSI Photovoltaic Industry ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3147",
+    "fund": "CSOP SZSE ChiNext ETF",
+    "synthetic": true,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3149",
+    "fund": "CSOP Hang Seng Pioneer Technology Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3153",
+    "fund": "CSOP Nikkei 225 Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3167",
+    "fund": "ICBC CSOP S&P New China Sectors ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3174",
+    "fund": "CSOP Hang Seng Biotech ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3193",
+    "fund": "CSOP Yinhua CSI 5G Communications Theme ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3199",
+    "fund": "ICBC CSOP FTSE Chinese Government and Policy Bank Bond Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3431",
+    "fund": "CSOP Samsung FTSE HK-Korea Tech+ Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3432",
+    "fund": "CSOP MSCI HK China Connect Select ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3433",
+    "fund": "CSOP FTSE US Treasury 20+ Years Index ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -203,8 +238,8 @@
     "active": true
   },
   {
-    "ticker": "3431",
-    "fund": "CSOP FTSE HK-Korea Tech+ Index ETF",
+    "ticker": "3454",
+    "fund": "CSOP MAG Seven ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -217,22 +252,15 @@
     "active": true
   },
   {
-    "ticker": "2802",
-    "fund": "CSOP HSCEI Covered Call Active ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3101",
-    "fund": "CSOP Huatai-PB CSI A500 ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
     "ticker": "3473",
     "fund": "CSOP FTSE Asia Tech and Dividend Index ETF",
+    "synthetic": false,
+    "cat": "ETF",
+    "active": true
+  },
+  {
+    "ticker": "3499",
+    "fund": "CSOP Solactive Asia AI Bottleneck Index ETF",
     "synthetic": false,
     "cat": "ETF",
     "active": true
@@ -245,20 +273,6 @@
     "active": true
   },
   {
-    "ticker": "3030",
-    "fund": "CSOP Gold ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3121",
-    "fund": "CSOP KOSPI 200 ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
     "ticker": "3537",
     "fund": "CSOP KOSPI 200 Covered Call Active ETF",
     "synthetic": true,
@@ -266,85 +280,8 @@
     "active": true
   },
   {
-    "ticker": "3499",
-    "fund": "CSOP Solactive Asia AI Bottleneck Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "3149",
-    "fund": "CSOP Hang Seng Pioneer Technology Index ETF",
-    "synthetic": false,
-    "cat": "ETF",
-    "active": true
-  },
-  {
-    "ticker": "7588",
-    "fund": "CSOP Hang Seng China Enterprises Index Daily (-2x) Inverse Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7288",
-    "fund": "CSOP Hang Seng China Enterprises Index Daily (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7300",
-    "fund": "CSOP Hang Seng Index Daily (-1x) Inverse Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
     "ticker": "7200",
     "fund": "CSOP Hang Seng Index Daily (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7500",
-    "fund": "CSOP Hang Seng Index Daily (-2x) Inverse Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7568",
-    "fund": "CSOP NASDAQ-100 Index Daily (-2x) Inverse Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7266",
-    "fund": "CSOP NASDAQ-100 Index Daily (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7299",
-    "fund": "CSOP Gold Futures Daily (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7233",
-    "fund": "CSOP CSI 300 Index Daily (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7552",
-    "fund": "CSOP Hang Seng TECH Index Daily (-2x) Inverse Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
@@ -357,8 +294,8 @@
     "active": true
   },
   {
-    "ticker": "7515",
-    "fund": "CSOP Nikkei 225 Daily (-2x) Inverse Product",
+    "ticker": "7233",
+    "fund": "CSOP CSI 300 Index Daily (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
@@ -371,43 +308,29 @@
     "active": true
   },
   {
-    "ticker": "7376",
-    "fund": "CSOP Bitcoin Futures Daily (-1x) Inverse Product",
+    "ticker": "7266",
+    "fund": "CSOP NASDAQ-100 Index Daily (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
   },
   {
-    "ticker": "7788",
-    "fund": "CSOP NVIDIA Daily Max (2x) Leveraged Product",
+    "ticker": "7288",
+    "fund": "CSOP Hang Seng China Enterprises Index Daily (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
   },
   {
-    "ticker": "7388",
-    "fund": "CSOP NVIDIA Daily Max (-2x) Inverse Product",
+    "ticker": "7299",
+    "fund": "CSOP Gold Futures Daily (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
   },
   {
-    "ticker": "7766",
-    "fund": "CSOP Tesla Daily Max (2x) Leveraged Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7366",
-    "fund": "CSOP Tesla Daily Max (-2x) Inverse Product",
-    "synthetic": false,
-    "cat": "LI",
-    "active": true
-  },
-  {
-    "ticker": "7711",
-    "fund": "CSOP Coinbase Daily Max (2x) Leveraged Product",
+    "ticker": "7300",
+    "fund": "CSOP Hang Seng Index Daily (-1x) Inverse Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
@@ -420,8 +343,29 @@
     "active": true
   },
   {
-    "ticker": "7799",
-    "fund": "CSOP MicroStrategy Daily Max (2x) Leveraged Product",
+    "ticker": "7347",
+    "fund": "CSOP Samsung Electronics Daily Max (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7366",
+    "fund": "CSOP Tesla Daily Max (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7376",
+    "fund": "CSOP Bitcoin Futures Daily (-1x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7388",
+    "fund": "CSOP NVIDIA Daily Max (-2x) Inverse Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
@@ -434,8 +378,50 @@
     "active": true
   },
   {
-    "ticker": "7777",
-    "fund": "CSOP Berkshire Daily Max (2x) Leveraged Product",
+    "ticker": "7500",
+    "fund": "CSOP Hang Seng Index Daily (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7515",
+    "fund": "CSOP Nikkei 225 Daily (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7552",
+    "fund": "CSOP Hang Seng TECH Index Daily (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7568",
+    "fund": "CSOP NASDAQ-100 Index Daily (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7588",
+    "fund": "CSOP Hang Seng China Enterprises Index Daily (-2x) Inverse Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7709",
+    "fund": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7711",
+    "fund": "CSOP Coinbase Daily Max (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
@@ -448,15 +434,36 @@
     "active": true
   },
   {
-    "ticker": "7347",
-    "fund": "CSOP Samsung Electronics Daily Max (-2x) Inverse Product",
+    "ticker": "7766",
+    "fund": "CSOP Tesla Daily Max (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
   },
   {
-    "ticker": "7709",
-    "fund": "CSOP SK Hynix Daily Max (2x) Leveraged Product",
+    "ticker": "7772",
+    "fund": "CSOP KIOXIA Daily Max (1.25x) Leveraged Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7777",
+    "fund": "CSOP Berkshire Daily Max (2x) Leveraged Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7788",
+    "fund": "CSOP NVIDIA Daily Max (2x) Leveraged Product",
+    "synthetic": false,
+    "cat": "LI",
+    "active": true
+  },
+  {
+    "ticker": "7799",
+    "fund": "CSOP MicroStrategy Daily Max (2x) Leveraged Product",
     "synthetic": false,
     "cat": "LI",
     "active": true
