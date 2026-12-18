@@ -145,6 +145,7 @@
       <button class="btn ok" id="saveBtn" disabled>💾 儲存到 GitHub</button>
       <button class="btn" id="addBtn" disabled>＋ 新增一列</button>
       <button class="btn" id="importBtn" disabled>📥 匯入 Excel</button>
+      <button class="btn" id="importPdfBtn" disabled>📥 匯入 PDF</button>
       <button class="btn ghost" id="reloadBtn" disabled>↻ 重新讀取</button>
       <input type="file" id="fileInput" accept=".xlsx,.xls,.csv" style="display:none">
       <div class="stats" id="stats"></div>
@@ -170,7 +171,8 @@
     <div class="hint" style="margin-top:10px">
       • <b>類別</b>：ETF 或 L&amp;I（槓桿及反向）。 <b>Synthetic</b>：合成 ETF（交易所買賣基金）。<br>
       • <b>啟用</b>：取消勾選可讓該產品從抽題池中隱藏（不下架資料，只是不抽）。<br>
-      • <b>匯入 Excel</b>：使用與原始 HR Excel 相同的格式（Table 1 = ETF、Table 2 = L&amp;I），會以 Excel 內容<b>整份取代</b>目前清單。
+      • <b>匯入 Excel</b>：使用與原始 HR Excel 相同的格式（Table 1 = ETF、Table 2 = L&amp;I），會以 Excel 內容<b>整份取代</b>目前清單。<br>
+      • <b>匯入 PDF</b>：把 CSOP 官方產品一覽表 PDF 傳給 WorkBuddy 解析（可同時含 ETF 與 L&amp;I、自動忽略 Mutual Fund），解析好會直接更新 <code>products.json</code>，再按「↻ 重新讀取」即可看到最新清單。
     </div>
   </section>
 
@@ -187,6 +189,29 @@
     <div class="actions">
       <button class="btn ghost" id="modalCancel">取消</button>
       <button class="btn primary" id="modalOk">確定</button>
+    </div>
+  </div>
+</div>
+
+<!-- PDF 匯入說明 -->
+<div class="modal-mask" id="pdfMask">
+  <div class="modal" style="max-width:540px">
+    <h3>📥 匯入 PDF — 產品一覽表</h3>
+    <p style="margin-bottom:12px">
+      PDF 的表格解析由 <b>WorkBuddy</b> 處理（可同時抓到 ETF 與 L&amp;I、自動忽略 Mutual Fund，並保留 <code>active</code> 設定）。請依以下步驟：
+    </p>
+    <ol style="font-size:13.5px;line-height:1.8;margin:0 0 16px;padding-left:22px;color:var(--ink)">
+      <li>在 WorkBuddy 對話中，把 CSOP 官方產品一覽表 <b>PDF 傳給我</b>（拖入或貼上檔案路徑）。</li>
+      <li>我會解析並列出差異（新增／改名／移除），確認後直接更新 <code>products.json</code>。</li>
+      <li>回到本頁按 <b>↻ 重新讀取</b>，即顯示最新清單；確認無誤後按 <b>💾 儲存到 GitHub</b>（或由我直接部署）。</li>
+    </ol>
+    <div style="background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:12.5px;line-height:1.6;color:var(--muted);margin-bottom:16px">
+      💡 你可以直接複製這句話給我：<br>
+      <code id="pdfPrompt" style="user-select:all">請用這份 CSOP 產品一覽表 PDF 更新抽題系統的 products.json，先顯示差異再更新。</code>
+    </div>
+    <div class="actions">
+      <button class="btn" id="pdfCopyBtn">複製提示文字</button>
+      <button class="btn primary" id="pdfCloseBtn">我知道了</button>
     </div>
   </div>
 </div>
@@ -218,7 +243,7 @@ function saveCfg(){
 }
 function syncAuthUI(){
   const ok = !!(CFG.token && CFG.owner && CFG.repo);
-  ["saveBtn","addBtn","importBtn","reloadBtn"].forEach(id=>$(id).disabled=!ok);
+  ["saveBtn","addBtn","importBtn","importPdfBtn","reloadBtn"].forEach(id=>$(id).disabled=!ok);
   $("logoutBtn").style.display = CFG.token ? "inline-block" : "none";
 }
 
@@ -469,6 +494,21 @@ function extractFromWorkbook(wb){
   out.splice(firstLi<0?out.length:firstLi,0,...extra);
   return out;
 }
+
+/* ============================ PDF 匯入說明 ============================ */
+$("importPdfBtn").onclick=()=>{ $("pdfMask").classList.add("show"); };
+$("pdfCloseBtn").onclick=()=>{ $("pdfMask").classList.remove("show"); };
+$("pdfMask").addEventListener("click", e=>{ if(e.target===$("pdfMask")) $("pdfMask").classList.remove("show"); });
+$("pdfCopyBtn").onclick=async()=>{
+  const t=$("pdfPrompt").textContent;
+  try{ await navigator.clipboard.writeText(t); $("pdfCopyBtn").textContent="✅ 已複製"; }
+  catch(e){
+    const ta=document.createElement("textarea"); ta.value=t; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand("copy"); $("pdfCopyBtn").textContent="✅ 已複製"; }catch(_){ $("pdfCopyBtn").textContent="請手動選取複製"; }
+    document.body.removeChild(ta);
+  }
+  setTimeout(()=>{ $("pdfCopyBtn").textContent="複製提示文字"; }, 2000);
+};
 
 /* ============================ 設定 / 登出 ============================ */
 $("saveSettings").onclick=saveCfg;
